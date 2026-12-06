@@ -48,3 +48,46 @@ The job starts in the background, and the script prints its ID. Follow it with `
 hf sync hf://buckets/<you>/nanogpt-jobs/out ./out
 uv run --with-requirements requirements.txt sample.py "Once upon a time"
 ```
+## Training Reproduction
+
+Successfully reproduced the NanoGPT training workflow using Hugging Face Jobs on Windows with Git Bash.
+
+### Training configuration
+
+| Parameter | Value |
+|---|---|
+| Architecture | GPT-style Transformer |
+| Parameters | ~51M |
+| Dataset | TinyStories |
+| GPU | NVIDIA A100 80 GB |
+| Training job runtime | 31m 51s |
+| Scheduling time | 15m 17s |
+| Estimated compute cost | $1.33 |
+| Model weights | 204.9 MB |
+| Status | Completed |
+
+### Training command
+
+```bash
+MSYS2_ARG_CONV_EXCL='*' bash run_on_hf.sh train.py a100-large 1h
+```
+
+### Inference
+
+```bash
+uv run --with-requirements requirements.txt sample.py "Once upon a time"
+```
+
+The trained model successfully generates short, coherent stories, although occasional repetition, grammatical errors and inconsistencies remain.
+
+### Technical observations
+
+- Persistent storage using Hugging Face Buckets.
+- Remote execution using Docker containers and volume mounting.
+- Windows compatibility using Git Bash and LF line endings.
+- GPU scheduling and dependency installation affect total experiment duration.
+- Model weights are saved periodically, but the original implementation does not support full training resumption.
+
+### Attribution
+
+This work reproduces the original training implementation by [scienceetonnante](https://github.com/scienceetonnante/nanogpt-jobs). The original model architecture and training algorithm remain unchanged.
