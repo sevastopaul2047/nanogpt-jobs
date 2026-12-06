@@ -1,0 +1,908 @@
+Downloading tiktoken (1.1MiB)
+Downloading nvidia-nvjitlink (44.5MiB)
+Downloading networkx (2.0MiB)
+Downloading nvidia-cuda-nvrtc (44.8MiB)
+Downloading pyarrow (52.5MiB)
+Downloading nvidia-nvshmem-cu13 (129.1MiB)
+Downloading nvidia-cusparse (144.0MiB)
+Downloading nvidia-cusparselt-cu13 (162.3MiB)
+Downloading nvidia-nccl-cu13 (206.0MiB)
+Downloading nvidia-cufft (208.1MiB)
+Downloading cuda-bindings (8.0MiB)
+Downloading pandas (11.5MiB)
+Downloading numpy (15.0MiB)
+Downloading nvidia-cusolver (217.4MiB)
+Downloading nvidia-cublas (386.1MiB)
+Downloading triton (272.4MiB)
+Downloading nvidia-cuda-cccl (3.9MiB)
+Downloading nvidia-cuda-cupti (11.4MiB)
+Downloading nvidia-cufile (1.3MiB)
+Downloading nvidia-cuda-runtime (2.2MiB)
+Downloading nvidia-cudnn-cu13 (495.1MiB)
+Downloading hf-xet (4.1MiB)
+Downloading sympy (6.0MiB)
+Downloading torch (514.2MiB)
+ Downloaded tiktoken
+ Downloaded nvidia-cufile
+ Downloaded nvidia-cuda-runtime
+ Downloaded networkx
+ Downloaded hf-xet
+ Downloaded sympy
+ Downloaded cuda-bindings
+ Downloaded nvidia-cuda-cupti
+ Downloaded nvidia-cuda-cccl
+ Downloaded numpy
+ Downloaded pandas
+ Downloaded nvidia-cuda-nvrtc
+ Downloaded nvidia-nvjitlink
+ Downloaded pyarrow
+ Downloaded nvidia-nvshmem-cu13
+ Downloaded nvidia-cusparse
+ Downloaded nvidia-cusparselt-cu13
+ Downloaded nvidia-nccl-cu13
+ Downloaded nvidia-cufft
+ Downloaded nvidia-cusolver
+ Downloaded triton
+ Downloaded nvidia-cublas
+ Downloaded nvidia-cudnn-cu13
+ Downloaded torch
+Installed 56 packages in 330ms
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+README.md:   0%|          | 0.00/1.06k [00:00<?, ?B/s][AREADME.md: 100%|██████████| 1.06k/1.06k [00:00<00:00, 4.90MB/s]
+
+data/train-00000-of-00004-2d5a1467fff108(…): reconstructing file:   0%|          |  0.00B /  249MB            [Adata/train-00000-of-00004-2d5a1467fff108(…): downloading bytes:           |  0.00B            data/train-00000-of-00004-2d5a1467fff108(…): downloading bytes:           |  156kB            
+data/train-00000-of-00004-2d5a1467fff108(…): reconstructing file:   0%|          |  472kB /  249MB            [Adata/train-00000-of-00004-2d5a1467fff108(…): downloading bytes: █▊        | 45.6MB, 3.59MB/s  
+data/train-00000-of-00004-2d5a1467fff108(…): reconstructing file:   8%|▊         | 20.1MB /  249MB, 1.26MB/s  [Adata/train-00000-of-00004-2d5a1467fff108(…): downloading bytes: ███▋      | 92.0MB, 6.26MB/s  
+data/train-00000-of-00004-2d5a1467fff108(…): reconstructing file:  54%|█████▍    |  134MB /  249MB, 8.26MB/s  [Adata/train-00000-of-00004-2d5a1467fff108(…): downloading bytes: █████████▎|  233MB, 19.3MB/s  data/train-00000-of-00004-2d5a1467fff108(…): downloading bytes: ██████████|  248MB, 20.4MB/s  data/train-00000-of-00004-2d5a1467fff108(…): downloading bytes: ██████████|  248MB, 20.4MB/s  
+data/train-00000-of-00004-2d5a1467fff108(…): reconstructing file: 100%|██████████|  249MB /  249MB, 21.3MB/s  
+
+data/train-00001-of-00004-5852b56a2bd28f(…): reconstructing file:   0%|          |  0.00B /  248MB            [Adata/train-00001-of-00004-5852b56a2bd28f(…): downloading bytes:           |  0.00B            data/train-00001-of-00004-5852b56a2bd28f(…): downloading bytes:           |  102kB            data/train-00001-of-00004-5852b56a2bd28f(…): downloading bytes: █████▊    |  146MB, 10.9MB/s  
+data/train-00001-of-00004-5852b56a2bd28f(…): reconstructing file:  27%|██▋       | 67.1MB /  248MB            [Adata/train-00001-of-00004-5852b56a2bd28f(…): downloading bytes: ██████████|  247MB, 21.9MB/s  data/train-00001-of-00004-5852b56a2bd28f(…): downloading bytes: ██████████|  247MB, 21.9MB/s  
+data/train-00001-of-00004-5852b56a2bd28f(…): reconstructing file: 100%|██████████|  248MB /  248MB, 23.0MB/s  
+
+data/train-00002-of-00004-a26307300439e9(…): reconstructing file:   0%|          |  0.00B /  246MB            [Adata/train-00002-of-00004-a26307300439e9(…): downloading bytes:           |  0.00B            data/train-00002-of-00004-a26307300439e9(…): downloading bytes:           |  485kB, 4.94kB/s  data/train-00002-of-00004-a26307300439e9(…): downloading bytes: ██████▊   |  169MB, 13.7MB/s  
+data/train-00002-of-00004-a26307300439e9(…): reconstructing file: 100%|██████████|  246MB /  246MB            [Adata/train-00002-of-00004-a26307300439e9(…): downloading bytes: ██████████|  245MB, 21.5MB/s  data/train-00002-of-00004-a26307300439e9(…): downloading bytes: ██████████|  245MB, 21.5MB/s  
+data/train-00002-of-00004-a26307300439e9(…): reconstructing file: 100%|██████████|  246MB /  246MB, 22.9MB/s  
+
+data/train-00003-of-00004-d243063613e5a0(…): reconstructing file:   0%|          |  0.00B /  248MB            [Adata/train-00003-of-00004-d243063613e5a0(…): downloading bytes:           |  0.00B            data/train-00003-of-00004-d243063613e5a0(…): downloading bytes:           |  252kB, 3.30kB/s  data/train-00003-of-00004-d243063613e5a0(…): downloading bytes: ██████▋   |  166MB, 13.9MB/s  
+data/train-00003-of-00004-d243063613e5a0(…): reconstructing file:  54%|█████▍    |  134MB /  248MB            [Adata/train-00003-of-00004-d243063613e5a0(…): downloading bytes: ██████████|  247MB, 21.7MB/s  data/train-00003-of-00004-d243063613e5a0(…): downloading bytes: ██████████|  247MB, 21.7MB/s  
+data/train-00003-of-00004-d243063613e5a0(…): reconstructing file: 100%|██████████|  248MB /  248MB, 22.9MB/s  
+
+data/validation-00000-of-00001-869c898b5(…): reconstructing file:   0%|          |  0.00B / 9.99MB            [Adata/validation-00000-of-00001-869c898b5(…): downloading bytes:           |  0.00B            data/validation-00000-of-00001-869c898b5(…): downloading bytes: ▍         |  487kB, 13.5kB/s  
+data/validation-00000-of-00001-869c898b5(…): reconstructing file: 100%|██████████| 9.99MB / 9.99MB            [Adata/validation-00000-of-00001-869c898b5(…): downloading bytes: ██████████| 9.95MB,  949kB/s  data/validation-00000-of-00001-869c898b5(…): downloading bytes: ██████████| 9.95MB,  949kB/s  
+data/validation-00000-of-00001-869c898b5(…): reconstructing file: 100%|██████████| 9.99MB / 9.99MB,  958kB/s  
+
+Generating train split:   0%|          | 0/2119719 [00:00<?, ? examples/s][A
+Generating train split:  20%|██        | 429000/2119719 [00:01<00:03, 428088.67 examples/s][A
+Generating train split:  41%|████      | 866930/2119719 [00:02<00:02, 430148.83 examples/s][A
+Generating train split:  63%|██████▎   | 1324860/2119719 [00:03<00:01, 433821.75 examples/s][A
+Generating train split:  85%|████████▌ | 1809790/2119719 [00:04<00:00, 444929.57 examples/s][AGenerating train split: 100%|██████████| 2119719/2119719 [00:04<00:00, 442195.34 examples/s]
+
+Generating validation split:   0%|          | 0/21990 [00:00<?, ? examples/s][AGenerating validation split: 100%|██████████| 21990/21990 [00:00<00:00, 468905.35 examples/s]
+Device: cuda | 51M parameters | 474M training tokens | 57,860 steps
+/root/.cache/uv/archive-v0/WIRw8zsq1Nxxol8RR-frg/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    100/57860 | loss 7.469 | 35,264 tokens/s | time left 3:43:38
+step    200/57860 | loss 4.844 | 62,775 tokens/s | time left 2:05:24
+step    300/57860 | loss 4.188 | 84,810 tokens/s | time left 1:32:40
+step    400/57860 | loss 3.891 | 102,833 tokens/s | time left 1:16:17
+step    500/57860 | loss 3.516 | 117,908 tokens/s | time left 1:06:25
+step    600/57860 | loss 3.641 | 129,375 tokens/s | time left 1:00:26
+step    700/57860 | loss 3.234 | 140,371 tokens/s | time left 0:55:36
+step    800/57860 | loss 3.078 | 149,931 tokens/s | time left 0:51:58
+step    900/57860 | loss 3.094 | 158,290 tokens/s | time left 0:49:08
+step   1000/57860 | loss 2.734 | 165,653 tokens/s | time left 0:46:52
+step   1100/57860 | loss 2.766 | 172,193 tokens/s | time left 0:45:00
+step   1200/57860 | loss 2.859 | 178,066 tokens/s | time left 0:43:27
+step   1300/57860 | loss 2.578 | 183,340 tokens/s | time left 0:42:07
+step   1400/57860 | loss 2.391 | 188,146 tokens/s | time left 0:40:58
+step   1500/57860 | loss 2.375 | 192,521 tokens/s | time left 0:39:58
+step   1600/57860 | loss 2.516 | 196,531 tokens/s | time left 0:39:05
+step   1700/57860 | loss 2.266 | 200,168 tokens/s | time left 0:38:18
+step   1800/57860 | loss 2.203 | 203,486 tokens/s | time left 0:37:37
+step   1900/57860 | loss 2.266 | 206,591 tokens/s | time left 0:36:59
+step   2000/57860 | loss 2.203 | 209,453 tokens/s | time left 0:36:25
+
+Once upon a time, there was a little girl named Sue. Sue was playing in the park. She was wearing a soft dress. Sue was very excited to see the flowers. She ran to the garden and brought her favorite color. Sue smiled and hugged the birds.
+
+When Sue went home, she smiled back and thanked her mom. Sue felt so happy that she made her feel better. She did not need to finish her care about her fun day.
+
+step   2100/57860 | loss 2.297 | 209,449 tokens/s | time left 0:36:21
+step   2200/57860 | loss 1.969 | 211,880 tokens/s | time left 0:35:52
+step   2300/57860 | loss 2.328 | 214,172 tokens/s | time left 0:35:25
+step   2400/57860 | loss 2.047 | 216,323 tokens/s | time left 0:35:00
+step   2500/57860 | loss 2.156 | 218,330 tokens/s | time left 0:34:37
+step   2600/57860 | loss 2.328 | 220,090 tokens/s | time left 0:34:17
+step   2700/57860 | loss 1.961 | 221,859 tokens/s | time left 0:33:57
+step   2800/57860 | loss 1.977 | 223,524 tokens/s | time left 0:33:38
+step   2900/57860 | loss 2.188 | 225,150 tokens/s | time left 0:33:20
+step   3000/57860 | loss 1.984 | 226,692 tokens/s | time left 0:33:02
+step   3100/57860 | loss 2.172 | 228,116 tokens/s | time left 0:32:47
+step   3200/57860 | loss 2.203 | 229,480 tokens/s | time left 0:32:31
+step   3300/57860 | loss 2.047 | 230,814 tokens/s | time left 0:32:16
+step   3400/57860 | loss 1.914 | 232,095 tokens/s | time left 0:32:02
+step   3500/57860 | loss 1.914 | 233,327 tokens/s | time left 0:31:49
+step   3600/57860 | loss 1.836 | 234,479 tokens/s | time left 0:31:36
+step   3700/57860 | loss 2.062 | 235,596 tokens/s | time left 0:31:23
+step   3800/57860 | loss 2.047 | 236,636 tokens/s | time left 0:31:11
+step   3900/57860 | loss 2.094 | 237,663 tokens/s | time left 0:31:00
+step   4000/57860 | loss 1.867 | 238,647 tokens/s | time left 0:30:49
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sand. One day, she found a big, juicy tree in her backyard. She picked it up and tried to keep it safe. 
+
+But the tree was too big for a girl who couldn't fit. It was too heavy for her to get it. Lily felt sad and cried a lot. She wanted to stay with her, but her mommy told her not to worry because the tree seemed too big for her. 
+
+Lily's mommy was eager to share the tree with birds. She took it to the kitchen and gave them some Rob. Lily was happy again and the tree felt good. She didn't want to get too small, but she was happy because she had a nice tree to keep it safe.
+
+step   4100/57860 | loss 1.992 | 237,761 tokens/s | time left 0:30:52
+step   4200/57860 | loss 1.945 | 238,687 tokens/s | time left 0:30:42
+step   4300/57860 | loss 1.953 | 239,522 tokens/s | time left 0:30:32
+step   4400/57860 | loss 2.000 | 240,333 tokens/s | time left 0:30:22
+step   4500/57860 | loss 1.961 | 241,112 tokens/s | time left 0:30:13
+step   4600/57860 | loss 1.969 | 241,905 tokens/s | time left 0:30:04
+step   4700/57860 | loss 1.992 | 242,681 tokens/s | time left 0:29:54
+step   4800/57860 | loss 1.914 | 243,411 tokens/s | time left 0:29:46
+step   4900/57860 | loss 1.914 | 244,070 tokens/s | time left 0:29:38
+step   5000/57860 | loss 1.836 | 244,700 tokens/s | time left 0:29:30
+step   5100/57860 | loss 1.844 | 245,304 tokens/s | time left 0:29:22
+step   5200/57860 | loss 1.898 | 245,889 tokens/s | time left 0:29:14
+step   5300/57860 | loss 1.852 | 246,481 tokens/s | time left 0:29:07
+step   5400/57860 | loss 1.992 | 247,102 tokens/s | time left 0:28:59
+step   5500/57860 | loss 1.820 | 247,696 tokens/s | time left 0:28:52
+step   5600/57860 | loss 1.867 | 248,270 tokens/s | time left 0:28:44
+step   5700/57860 | loss 1.875 | 248,830 tokens/s | time left 0:28:37
+step   5800/57860 | loss 1.984 | 249,364 tokens/s | time left 0:28:30
+step   5900/57860 | loss 1.828 | 249,861 tokens/s | time left 0:28:24
+step   6000/57860 | loss 1.867 | 250,359 tokens/s | time left 0:28:17
+
+Once upon a time, there was a little girl named Lily. She loved to collect pretty dresses and shiny dresses. One day, she went to my room to find her favorite dress. But when she got it, it fell off and broke. Lily was sad and didn't know what to do. 
+
+Her mom came into her room and saw what happened. She asked what happened. Lily told her her about her broken dress and her mom helped her fix it. She said, "It's okay, Lily. You can try again. Just be careful next time and don't lose any more necklace." 
+
+Lily continued to play with her toys, but she didn't have any friends to play with. She went to the park with her mom and saw a man with a big bag. The man smiled and picked up the pretty necklace. Lily was so happy and thanked the man. She said, "I'm so glad you tried to find my pretty dress. But I was having so much fun." The man in her room and said, "You're welcome, Lily. Just remember to be careful and don't lose anything else." Lily nodded and thanked the man. From that day on, Lily learned to be careful and to always ask before you play with something else.
+
+step   6100/57860 | loss 1.977 | 249,165 tokens/s | time left 0:28:22
+step   6200/57860 | loss 1.898 | 249,617 tokens/s | time left 0:28:15
+step   6300/57860 | loss 1.797 | 250,068 tokens/s | time left 0:28:09
+step   6400/57860 | loss 1.727 | 250,507 tokens/s | time left 0:28:03
+step   6500/57860 | loss 1.742 | 250,935 tokens/s | time left 0:27:57
+step   6600/57860 | loss 1.727 | 251,365 tokens/s | time left 0:27:51
+step   6700/57860 | loss 1.773 | 251,763 tokens/s | time left 0:27:45
+step   6800/57860 | loss 1.555 | 252,149 tokens/s | time left 0:27:39
+step   6900/57860 | loss 1.719 | 252,533 tokens/s | time left 0:27:33
+step   7000/57860 | loss 1.945 | 252,884 tokens/s | time left 0:27:28
+step   7100/57860 | loss 1.758 | 253,243 tokens/s | time left 0:27:22
+step   7200/57860 | loss 1.672 | 253,588 tokens/s | time left 0:27:17
+step   7300/57860 | loss 1.844 | 253,914 tokens/s | time left 0:27:11
+step   7400/57860 | loss 1.906 | 254,233 tokens/s | time left 0:27:06
+step   7500/57860 | loss 1.750 | 254,554 tokens/s | time left 0:27:01
+step   7600/57860 | loss 1.727 | 254,866 tokens/s | time left 0:26:55
+step   7700/57860 | loss 1.945 | 255,167 tokens/s | time left 0:26:50
+step   7800/57860 | loss 1.781 | 255,466 tokens/s | time left 0:26:45
+step   7900/57860 | loss 1.695 | 255,764 tokens/s | time left 0:26:40
+step   8000/57860 | loss 1.820 | 256,053 tokens/s | time left 0:26:35
+
+Once upon a time, there was a little girl named Lily. She was feeling very lonely because she had no friends who was always crying and crying. One day, she decided to go on an adventure. She walked down the street and saw a little boy crying.
+
+"What's wrong?" asked Lily.
+
+"I lost my toy," said the boy. "I feel troubled and so sad when I lost it."
+
+"Don't worry," said Lily. "I will help you find it."
+
+So the two friends searched all day, but they couldn't find the toy. Finally, they decided to give it back to the boy.
+
+The boy smiled and said, "Thank you so much! That's very kind of you."
+
+Lily smiled and said, "I'm happy too. We can always be friends and help each other."
+
+step   8100/57860 | loss 1.852 | 255,333 tokens/s | time left 0:26:36
+step   8200/57860 | loss 1.828 | 255,613 tokens/s | time left 0:26:32
+step   8300/57860 | loss 1.789 | 255,900 tokens/s | time left 0:26:27
+step   8400/57860 | loss 1.688 | 256,196 tokens/s | time left 0:26:22
+step   8500/57860 | loss 1.602 | 256,486 tokens/s | time left 0:26:17
+step   8600/57860 | loss 1.891 | 256,760 tokens/s | time left 0:26:12
+step   8700/57860 | loss 1.820 | 257,030 tokens/s | time left 0:26:07
+step   8800/57860 | loss 1.680 | 257,288 tokens/s | time left 0:26:02
+step   8900/57860 | loss 1.727 | 257,539 tokens/s | time left 0:25:57
+step   9000/57860 | loss 1.742 | 257,786 tokens/s | time left 0:25:53
+step   9100/57860 | loss 1.688 | 258,029 tokens/s | time left 0:25:48
+step   9200/57860 | loss 1.758 | 258,259 tokens/s | time left 0:25:44
+step   9300/57860 | loss 1.812 | 258,482 tokens/s | time left 0:25:39
+step   9400/57860 | loss 1.844 | 258,703 tokens/s | time left 0:25:35
+step   9500/57860 | loss 1.562 | 258,915 tokens/s | time left 0:25:30
+step   9600/57860 | loss 1.875 | 259,113 tokens/s | time left 0:25:26
+step   9700/57860 | loss 1.602 | 259,316 tokens/s | time left 0:25:21
+step   9800/57860 | loss 1.641 | 259,516 tokens/s | time left 0:25:17
+step   9900/57860 | loss 1.805 | 259,703 tokens/s | time left 0:25:13
+step  10000/57860 | loss 1.789 | 259,879 tokens/s | time left 0:25:09
+
+Once upon a time, there was a little girl named Lily. She loved to play outside and pick flowers. One day, she saw a big, wide tree with lots of branches. She wanted to climb it, but she was too small.
+
+Lily's mommy told her to be careful and not to get too high. Lily took a deep breath and started to climb. She went up and up, up and up. Finally, she got to the top of the tree!
+
+Lily was so happy to be on top. She saw a beautiful view of the whole world from a new view. She felt proud of all the new things she had climbed.
+
+The moral of the story is that it's important to be careful and balance when you listen to others.
+
+step  10100/57860 | loss 1.625 | 259,255 tokens/s | time left 0:25:09
+step  10200/57860 | loss 1.664 | 259,437 tokens/s | time left 0:25:05
+step  10300/57860 | loss 1.656 | 259,618 tokens/s | time left 0:25:01
+step  10400/57860 | loss 1.547 | 259,794 tokens/s | time left 0:24:57
+step  10500/57860 | loss 1.641 | 259,946 tokens/s | time left 0:24:53
+step  10600/57860 | loss 1.641 | 260,119 tokens/s | time left 0:24:48
+step  10700/57860 | loss 1.734 | 260,283 tokens/s | time left 0:24:44
+step  10800/57860 | loss 1.656 | 260,452 tokens/s | time left 0:24:40
+step  10900/57860 | loss 1.797 | 260,624 tokens/s | time left 0:24:36
+step  11000/57860 | loss 1.664 | 260,794 tokens/s | time left 0:24:32
+step  11100/57860 | loss 1.852 | 260,966 tokens/s | time left 0:24:28
+step  11200/57860 | loss 1.711 | 261,140 tokens/s | time left 0:24:24
+step  11300/57860 | loss 1.570 | 261,332 tokens/s | time left 0:24:20
+step  11400/57860 | loss 1.781 | 261,493 tokens/s | time left 0:24:15
+step  11500/57860 | loss 1.555 | 261,638 tokens/s | time left 0:24:12
+step  11600/57860 | loss 1.766 | 261,787 tokens/s | time left 0:24:08
+step  11700/57860 | loss 1.602 | 261,943 tokens/s | time left 0:24:04
+step  11800/57860 | loss 1.828 | 262,094 tokens/s | time left 0:24:00
+step  11900/57860 | loss 1.719 | 262,242 tokens/s | time left 0:23:56
+step  12000/57860 | loss 1.672 | 262,386 tokens/s | time left 0:23:52
+
+Once upon a time there was a little girl called Amy. She was 3 years old and she loved to wear her dress every day. One day, Amy went outside to play with her friends. She had a bright idea, so she decided to go on an adventure and find something special.
+
+Amy set off down the path and soon she found a big tree that hung tied up in the branches. She was excited and quickly ran towards it for a long time.
+
+When she got to the tree, she realized it was so high up she could see the whole world! She was so excited that she started to jump up and down and the tree trunk. She was so happy with her different skill and she ran around with it, smiled with joy.
+
+The fruits cut all around her hands, making her feel so happy and excited that she was finally able to open the trunk and find a tasty treat. Then she held up the empty trunk and ran home with a smile on her face.
+
+step  12100/57860 | loss 1.789 | 261,761 tokens/s | time left 0:23:52
+step  12200/57860 | loss 1.711 | 261,908 tokens/s | time left 0:23:48
+step  12300/57860 | loss 1.742 | 262,043 tokens/s | time left 0:23:44
+step  12400/57860 | loss 1.711 | 262,185 tokens/s | time left 0:23:40
+step  12500/57860 | loss 1.617 | 262,314 tokens/s | time left 0:23:37
+step  12600/57860 | loss 1.727 | 262,454 tokens/s | time left 0:23:33
+step  12700/57860 | loss 1.766 | 262,589 tokens/s | time left 0:23:29
+step  12800/57860 | loss 1.742 | 262,722 tokens/s | time left 0:23:25
+step  12900/57860 | loss 1.586 | 262,855 tokens/s | time left 0:23:21
+step  13000/57860 | loss 1.547 | 262,997 tokens/s | time left 0:23:17
+step  13100/57860 | loss 1.523 | 263,145 tokens/s | time left 0:23:13
+step  13200/57860 | loss 1.625 | 263,282 tokens/s | time left 0:23:10
+step  13300/57860 | loss 1.789 | 263,416 tokens/s | time left 0:23:06
+step  13400/57860 | loss 1.695 | 263,556 tokens/s | time left 0:23:02
+step  13500/57860 | loss 1.656 | 263,695 tokens/s | time left 0:22:58
+step  13600/57860 | loss 1.789 | 263,814 tokens/s | time left 0:22:54
+step  13700/57860 | loss 1.711 | 263,925 tokens/s | time left 0:22:51
+step  13800/57860 | loss 1.500 | 264,041 tokens/s | time left 0:22:47
+step  13900/57860 | loss 1.664 | 264,155 tokens/s | time left 0:22:43
+step  14000/57860 | loss 1.617 | 264,274 tokens/s | time left 0:22:40
+
+Once upon a time there was a girl named Lucy. Every day she loved to play outside and run around. One day, Lucy was feeling very anxious. She had to not go outside to play. She stopped and looked at the sky, wishing she could go outside and play more.
+
+Lucy's mom came to her and said, "No, Lucy. You can't go outside alone!" But Lucy wanted to go outside and play longer. She put on her favorite dress and went outside.
+
+Later that day, her dad came home with a big surprise for her. He said, "Lucy, come and play now!" Lucy was so happy and went to play with her toys. She enjoyed playing and running, and she forgot all about her mom's warning.
+
+step  14100/57860 | loss 1.648 | 263,833 tokens/s | time left 0:22:39
+step  14200/57860 | loss 1.727 | 263,965 tokens/s | time left 0:22:35
+step  14300/57860 | loss 1.688 | 264,060 tokens/s | time left 0:22:31
+step  14400/57860 | loss 1.711 | 264,155 tokens/s | time left 0:22:28
+step  14500/57860 | loss 1.594 | 264,251 tokens/s | time left 0:22:24
+step  14600/57860 | loss 1.508 | 264,357 tokens/s | time left 0:22:21
+step  14700/57860 | loss 1.758 | 264,445 tokens/s | time left 0:22:17
+step  14800/57860 | loss 1.602 | 264,540 tokens/s | time left 0:22:13
+step  14900/57860 | loss 1.641 | 264,624 tokens/s | time left 0:22:10
+step  15000/57860 | loss 1.516 | 264,722 tokens/s | time left 0:22:06
+step  15100/57860 | loss 1.664 | 264,807 tokens/s | time left 0:22:03
+step  15200/57860 | loss 1.570 | 264,896 tokens/s | time left 0:21:59
+step  15300/57860 | loss 1.719 | 264,985 tokens/s | time left 0:21:56
+step  15400/57860 | loss 1.711 | 265,094 tokens/s | time left 0:21:52
+step  15500/57860 | loss 1.656 | 265,211 tokens/s | time left 0:21:48
+step  15600/57860 | loss 1.594 | 265,310 tokens/s | time left 0:21:45
+step  15700/57860 | loss 1.781 | 265,382 tokens/s | time left 0:21:41
+step  15800/57860 | loss 1.648 | 265,459 tokens/s | time left 0:21:38
+step  15900/57860 | loss 1.648 | 265,535 tokens/s | time left 0:21:35
+step  16000/57860 | loss 1.547 | 265,601 tokens/s | time left 0:21:31
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in the park. One day, she saw a scary dog. The dog was big and scary. 
+
+Lily knew what to do. She ran to her mom and told her about the dog. Her mom hugged her and said, "Don't worry, we will get the dog back." 
+
+Lily and her mom went to the park and the dog was there. Lily was so happy that she forgot all about being scared. She played on the swings and the slide and the dog followed her. 
+
+After a while, Lily saw the dog again. She said, "Hi, dog! Do you want to play with me and my dog?" The dog barked and ran back to her. They played together until it was time to go home. Lily was so glad that she had a fun day with her dog.
+
+step  16100/57860 | loss 1.758 | 264,812 tokens/s | time left 0:21:32
+step  16200/57860 | loss 1.633 | 264,891 tokens/s | time left 0:21:28
+step  16300/57860 | loss 1.539 | 264,965 tokens/s | time left 0:21:25
+step  16400/57860 | loss 1.680 | 265,041 tokens/s | time left 0:21:21
+step  16500/57860 | loss 1.625 | 265,122 tokens/s | time left 0:21:18
+step  16600/57860 | loss 1.570 | 265,197 tokens/s | time left 0:21:15
+step  16700/57860 | loss 1.617 | 265,301 tokens/s | time left 0:21:11
+step  16800/57860 | loss 1.688 | 265,401 tokens/s | time left 0:21:07
+step  16900/57860 | loss 1.617 | 265,494 tokens/s | time left 0:21:04
+step  17000/57860 | loss 1.719 | 265,588 tokens/s | time left 0:21:00
+step  17100/57860 | loss 1.570 | 265,684 tokens/s | time left 0:20:57
+step  17200/57860 | loss 1.469 | 265,788 tokens/s | time left 0:20:53
+step  17300/57860 | loss 1.719 | 265,889 tokens/s | time left 0:20:50
+step  17400/57860 | loss 1.734 | 265,989 tokens/s | time left 0:20:46
+step  17500/57860 | loss 1.539 | 266,089 tokens/s | time left 0:20:43
+step  17600/57860 | loss 1.547 | 266,187 tokens/s | time left 0:20:39
+step  17700/57860 | loss 1.586 | 266,284 tokens/s | time left 0:20:35
+step  17800/57860 | loss 1.758 | 266,382 tokens/s | time left 0:20:32
+step  17900/57860 | loss 1.656 | 266,476 tokens/s | time left 0:20:28
+step  18000/57860 | loss 1.555 | 266,571 tokens/s | time left 0:20:25
+
+Once upon a time, in a faraway place, there lived a girl named Lily. One day, she went to the store with her mom, but she was too shy to tell her friends. Lily's mom asked her to bring a toy. Lily was scared and said, "No, mommy. I don't want to go on the trip."
+
+Her mom smiled and said, "Don't worry, Lily. I have a surprise for you. Let's go to the toy store." Lily was so excited! She loved it!
+
+At the store, Lily saw a big teddy bear. She wanted to get it, but she remembered her mom's words. "Mommy, can I get the teddy bear?" she asked. Her mom said, "Of course, Lily. You're having so much fun with your teddy. We can get your teddy."
+
+When they got home, Lily's mom gave her the teddy bear. Lily was so happy and said, "I love you, teddy. Thank you so much!" From that day on, Lily hugged her teddy every time she took a trip to the store. She never had to worry again.
+
+step  18100/57860 | loss 1.617 | 266,094 tokens/s | time left 0:20:24
+step  18200/57860 | loss 1.703 | 266,192 tokens/s | time left 0:20:21
+step  18300/57860 | loss 1.672 | 266,288 tokens/s | time left 0:20:17
+step  18400/57860 | loss 1.680 | 266,384 tokens/s | time left 0:20:13
+step  18500/57860 | loss 1.664 | 266,478 tokens/s | time left 0:20:10
+step  18600/57860 | loss 1.680 | 266,572 tokens/s | time left 0:20:06
+step  18700/57860 | loss 1.672 | 266,664 tokens/s | time left 0:20:03
+step  18800/57860 | loss 1.586 | 266,752 tokens/s | time left 0:20:00
+step  18900/57860 | loss 1.656 | 266,835 tokens/s | time left 0:19:56
+step  19000/57860 | loss 1.609 | 266,911 tokens/s | time left 0:19:53
+step  19100/57860 | loss 1.602 | 266,987 tokens/s | time left 0:19:49
+step  19200/57860 | loss 1.547 | 267,064 tokens/s | time left 0:19:46
+step  19300/57860 | loss 1.727 | 267,144 tokens/s | time left 0:19:42
+step  19400/57860 | loss 1.508 | 267,221 tokens/s | time left 0:19:39
+step  19500/57860 | loss 1.656 | 267,295 tokens/s | time left 0:19:36
+step  19600/57860 | loss 1.453 | 267,368 tokens/s | time left 0:19:32
+step  19700/57860 | loss 1.578 | 267,442 tokens/s | time left 0:19:29
+step  19800/57860 | loss 1.648 | 267,515 tokens/s | time left 0:19:25
+step  19900/57860 | loss 1.609 | 267,590 tokens/s | time left 0:19:22
+step  20000/57860 | loss 1.781 | 267,662 tokens/s | time left 0:19:19
+
+Once upon a time, in a big forest, there was a little boy named Tim. Tim was a very kind boy who loved to help others. He had a big dog named Max. The little boy was small and liked to play with Tim and his friends.
+
+One day, Tim and Max saw a big, happy cat. Tim said, " laughter, we should find out what the loud cat is!" So, Tim and Max started to follow the cat. They walked and walked until they found a big, soft, fat cat.
+
+The cat was so happy that it started to purr. Tim and Max felt good about helping the cat. They played with the cat all day, and they all lived happily ever after.
+
+step  20100/57860 | loss 1.523 | 267,331 tokens/s | time left 0:19:17
+step  20200/57860 | loss 1.703 | 267,392 tokens/s | time left 0:19:14
+step  20300/57860 | loss 1.688 | 267,450 tokens/s | time left 0:19:10
+step  20400/57860 | loss 1.633 | 267,521 tokens/s | time left 0:19:07
+step  20500/57860 | loss 1.656 | 267,588 tokens/s | time left 0:19:04
+step  20600/57860 | loss 1.617 | 267,658 tokens/s | time left 0:19:00
+step  20700/57860 | loss 1.461 | 267,724 tokens/s | time left 0:18:57
+step  20800/57860 | loss 1.594 | 267,789 tokens/s | time left 0:18:54
+step  20900/57860 | loss 1.555 | 267,864 tokens/s | time left 0:18:50
+step  21000/57860 | loss 1.680 | 267,942 tokens/s | time left 0:18:47
+step  21100/57860 | loss 1.594 | 268,018 tokens/s | time left 0:18:44
+step  21200/57860 | loss 1.484 | 268,095 tokens/s | time left 0:18:40
+step  21300/57860 | loss 1.547 | 268,170 tokens/s | time left 0:18:37
+step  21400/57860 | loss 1.641 | 268,243 tokens/s | time left 0:18:33
+step  21500/57860 | loss 1.609 | 268,318 tokens/s | time left 0:18:30
+step  21600/57860 | loss 1.742 | 268,391 tokens/s | time left 0:18:27
+step  21700/57860 | loss 1.695 | 268,463 tokens/s | time left 0:18:23
+step  21800/57860 | loss 1.648 | 268,533 tokens/s | time left 0:18:20
+step  21900/57860 | loss 1.609 | 268,605 tokens/s | time left 0:18:17
+step  22000/57860 | loss 1.547 | 268,676 tokens/s | time left 0:18:13
+
+Once upon a time, there was a boy named Timmy. Timmy loved to play outside with his friends. One day, Timmy's friend Sarah came over to play. Sarah had a very expensive toy that she really wanted. Timmy felt envious of Sarah's toy and wanted it for herself. 
+
+Timmy decided to have the toy for himself and trade it with Sarah. He went to Sarah's house and asked if she wanted to play with it. Sarah said yes and they both had so much fun playing with the toy.
+
+After playing for a while, Timmy realized that he didn't want to play with Sarah anymore because he was having too much fun. He told Sarah that it's not fair and that it's important to share with others. Sarah was feeling very sad and went home. From that day on, Timmy realized that sharing with his friend was more fun than having a toy.
+
+The moral of the story is that sometimes it's too late, even if you don't share with others.
+
+step  22100/57860 | loss 1.586 | 268,311 tokens/s | time left 0:18:12
+step  22200/57860 | loss 1.703 | 268,383 tokens/s | time left 0:18:08
+step  22300/57860 | loss 1.586 | 268,455 tokens/s | time left 0:18:05
+step  22400/57860 | loss 1.625 | 268,524 tokens/s | time left 0:18:02
+step  22500/57860 | loss 1.562 | 268,592 tokens/s | time left 0:17:58
+step  22600/57860 | loss 1.578 | 268,661 tokens/s | time left 0:17:55
+step  22700/57860 | loss 1.586 | 268,729 tokens/s | time left 0:17:52
+step  22800/57860 | loss 1.727 | 268,796 tokens/s | time left 0:17:49
+step  22900/57860 | loss 1.492 | 268,863 tokens/s | time left 0:17:45
+step  23000/57860 | loss 1.609 | 268,929 tokens/s | time left 0:17:42
+step  23100/57860 | loss 1.539 | 268,992 tokens/s | time left 0:17:39
+step  23200/57860 | loss 1.617 | 269,056 tokens/s | time left 0:17:35
+step  23300/57860 | loss 1.664 | 269,119 tokens/s | time left 0:17:32
+step  23400/57860 | loss 1.562 | 269,180 tokens/s | time left 0:17:29
+step  23500/57860 | loss 1.445 | 269,239 tokens/s | time left 0:17:25
+step  23600/57860 | loss 1.406 | 269,300 tokens/s | time left 0:17:22
+step  23700/57860 | loss 1.516 | 269,362 tokens/s | time left 0:17:19
+step  23800/57860 | loss 1.711 | 269,414 tokens/s | time left 0:17:16
+step  23900/57860 | loss 1.531 | 269,455 tokens/s | time left 0:17:12
+step  24000/57860 | loss 1.539 | 269,501 tokens/s | time left 0:17:09
+
+Once upon a time, there was a little girl named Lily. She loved to play with her dolls and stuffed animals. One day, her mom gave her a big box of crayons to draw on. Lily was so excited! She took a crayon and started drawing a flower.
+
+Her mom came in and asked what she was doing. Lily said, "I'm drawing a flower. It's so pretty!" Her mom smiled and said, "That's lovely. Can I help you?" Lily nodded and showed her mom how to draw a flower.
+
+Lily drew a big purple flower and her mom showed it to her. Her mom was so proud of her and said, "You're such a good artist! I'm so glad you're here." Lily smiled and said, "Thank you for being my best mom."
+
+step  24100/57860 | loss 1.539 | 269,189 tokens/s | time left 0:17:07
+step  24200/57860 | loss 1.555 | 269,239 tokens/s | time left 0:17:04
+step  24300/57860 | loss 1.422 | 269,291 tokens/s | time left 0:17:01
+step  24400/57860 | loss 1.602 | 269,339 tokens/s | time left 0:16:58
+step  24500/57860 | loss 1.555 | 269,389 tokens/s | time left 0:16:54
+step  24600/57860 | loss 1.531 | 269,450 tokens/s | time left 0:16:51
+step  24700/57860 | loss 1.438 | 269,510 tokens/s | time left 0:16:48
+step  24800/57860 | loss 1.445 | 269,569 tokens/s | time left 0:16:45
+step  24900/57860 | loss 1.500 | 269,627 tokens/s | time left 0:16:41
+step  25000/57860 | loss 1.625 | 269,687 tokens/s | time left 0:16:38
+step  25100/57860 | loss 1.664 | 269,745 tokens/s | time left 0:16:35
+step  25200/57860 | loss 1.492 | 269,800 tokens/s | time left 0:16:32
+step  25300/57860 | loss 1.547 | 269,857 tokens/s | time left 0:16:28
+step  25400/57860 | loss 1.547 | 269,914 tokens/s | time left 0:16:25
+step  25500/57860 | loss 1.531 | 269,970 tokens/s | time left 0:16:22
+step  25600/57860 | loss 1.500 | 270,027 tokens/s | time left 0:16:19
+step  25700/57860 | loss 1.547 | 270,083 tokens/s | time left 0:16:15
+step  25800/57860 | loss 1.625 | 270,139 tokens/s | time left 0:16:12
+step  25900/57860 | loss 1.453 | 270,195 tokens/s | time left 0:16:09
+step  26000/57860 | loss 1.523 | 270,249 tokens/s | time left 0:16:06
+
+Once upon a time, there was a big, ugly dragon. The dragon liked to cook food all day long. One day, the dragon was cooking food when a little girl named Lily came by.
+
+"Mommy, can I help you cook?" asked Lily.
+
+"Yes, but be careful. Don't burn the food or it will burn you," replied her mommy.
+
+Lily picked up her toys and went back to cooking. She put the food on a table and started to cook. She used her blocks and pots to make yummy food.
+
+Suddenly, Lily's little brother came in and started to play with the toys. He accidentally knocked over a vase and made a loud noise. 
+
+"Oh no! I'm sorry!" realized Lily's mommy was upset and didn't want to play with him anymore. But instead, Lily shouted, "Let's be nice and play together!"
+
+step  26100/57860 | loss 1.469 | 269,942 tokens/s | time left 0:16:04
+step  26200/57860 | loss 1.609 | 269,998 tokens/s | time left 0:16:01
+step  26300/57860 | loss 1.602 | 270,054 tokens/s | time left 0:15:57
+step  26400/57860 | loss 1.531 | 270,109 tokens/s | time left 0:15:54
+step  26500/57860 | loss 1.703 | 270,164 tokens/s | time left 0:15:51
+step  26600/57860 | loss 1.539 | 270,219 tokens/s | time left 0:15:48
+step  26700/57860 | loss 1.617 | 270,273 tokens/s | time left 0:15:44
+step  26800/57860 | loss 1.641 | 270,327 tokens/s | time left 0:15:41
+step  26900/57860 | loss 1.461 | 270,380 tokens/s | time left 0:15:38
+step  27000/57860 | loss 1.477 | 270,433 tokens/s | time left 0:15:35
+step  27100/57860 | loss 1.641 | 270,486 tokens/s | time left 0:15:32
+step  27200/57860 | loss 1.461 | 270,532 tokens/s | time left 0:15:28
+step  27300/57860 | loss 1.469 | 270,577 tokens/s | time left 0:15:25
+step  27400/57860 | loss 1.602 | 270,622 tokens/s | time left 0:15:22
+step  27500/57860 | loss 1.469 | 270,669 tokens/s | time left 0:15:19
+step  27600/57860 | loss 1.523 | 270,716 tokens/s | time left 0:15:16
+step  27700/57860 | loss 1.578 | 270,761 tokens/s | time left 0:15:13
+step  27800/57860 | loss 1.422 | 270,803 tokens/s | time left 0:15:09
+step  27900/57860 | loss 1.578 | 270,845 tokens/s | time left 0:15:06
+step  28000/57860 | loss 1.578 | 270,887 tokens/s | time left 0:15:03
+
+Once upon a time, there was a little girl named Lily. She loved to go to the park and play. One day, she and her mommy went to the park. While playing, they saw a little puppy. The puppy looked very playful, and Lily wanted to pet him.
+
+"Mommy, can I pet the puppy?" asked Lily.
+
+"Sure, but be careful, he's very delicate," replied mommy.
+
+Lily gave the puppy a big hug and they played together. She forgot all about the puppy and just enjoyed playing with him. When it was time to go home, she said goodbye to the puppy and promised to come back to the park soon.
+
+step  28100/57860 | loss 1.438 | 270,653 tokens/s | time left 0:15:01
+step  28200/57860 | loss 1.570 | 270,695 tokens/s | time left 0:14:58
+step  28300/57860 | loss 1.484 | 270,738 tokens/s | time left 0:14:54
+step  28400/57860 | loss 1.492 | 270,780 tokens/s | time left 0:14:51
+step  28500/57860 | loss 1.555 | 270,822 tokens/s | time left 0:14:48
+step  28600/57860 | loss 1.523 | 270,871 tokens/s | time left 0:14:45
+step  28700/57860 | loss 1.547 | 270,919 tokens/s | time left 0:14:42
+step  28800/57860 | loss 1.523 | 270,963 tokens/s | time left 0:14:39
+step  28900/57860 | loss 1.562 | 271,005 tokens/s | time left 0:14:35
+step  29000/57860 | loss 1.352 | 271,049 tokens/s | time left 0:14:32
+step  29100/57860 | loss 1.422 | 271,094 tokens/s | time left 0:14:29
+step  29200/57860 | loss 1.734 | 271,141 tokens/s | time left 0:14:26
+step  29300/57860 | loss 1.633 | 271,187 tokens/s | time left 0:14:23
+step  29400/57860 | loss 1.492 | 271,234 tokens/s | time left 0:14:20
+step  29500/57860 | loss 1.656 | 271,280 tokens/s | time left 0:14:16
+step  29600/57860 | loss 1.367 | 271,325 tokens/s | time left 0:14:13
+step  29700/57860 | loss 1.672 | 271,370 tokens/s | time left 0:14:10
+step  29800/57860 | loss 1.477 | 271,415 tokens/s | time left 0:14:07
+step  29900/57860 | loss 1.602 | 271,460 tokens/s | time left 0:14:04
+step  30000/57860 | loss 1.516 | 271,504 tokens/s | time left 0:14:01
+
+Once upon a time, there was a little girl named Lily. She had a pretty pink dress that she loved to wear. One day, Lily went outside to play in the rain. She jumped in puddles and got all wet. Her mom saw her and said, "Lily, please be careful. You are wet!"
+
+But Lily didn't listen. She splashed around and got very wet. Her mom gave her a big hug and said, "I told you so!" Lily stopped wet and her mom helped her out of the puddles.
+
+After playing in the rain, Lily's mom let her go inside. The door was closed, but Lily forgot about being wet. Her mom said, "Lily, remember to always listen. Come out and play with me." And Lily went to bed, happy and not wet anymore.
+
+step  30100/57860 | loss 1.469 | 271,263 tokens/s | time left 0:13:58
+step  30200/57860 | loss 1.375 | 271,308 tokens/s | time left 0:13:55
+step  30300/57860 | loss 1.367 | 271,352 tokens/s | time left 0:13:52
+step  30400/57860 | loss 1.492 | 271,396 tokens/s | time left 0:13:49
+step  30500/57860 | loss 1.531 | 271,439 tokens/s | time left 0:13:46
+step  30600/57860 | loss 1.594 | 271,482 tokens/s | time left 0:13:43
+step  30700/57860 | loss 1.531 | 271,525 tokens/s | time left 0:13:39
+step  30800/57860 | loss 1.453 | 271,568 tokens/s | time left 0:13:36
+step  30900/57860 | loss 1.477 | 271,610 tokens/s | time left 0:13:33
+step  31000/57860 | loss 1.570 | 271,651 tokens/s | time left 0:13:30
+step  31100/57860 | loss 1.469 | 271,693 tokens/s | time left 0:13:27
+step  31200/57860 | loss 1.523 | 271,734 tokens/s | time left 0:13:24
+step  31300/57860 | loss 1.484 | 271,775 tokens/s | time left 0:13:21
+step  31400/57860 | loss 1.492 | 271,816 tokens/s | time left 0:13:17
+step  31500/57860 | loss 1.508 | 271,856 tokens/s | time left 0:13:14
+step  31600/57860 | loss 1.617 | 271,896 tokens/s | time left 0:13:11
+step  31700/57860 | loss 1.641 | 271,936 tokens/s | time left 0:13:08
+step  31800/57860 | loss 1.516 | 271,976 tokens/s | time left 0:13:05
+step  31900/57860 | loss 1.609 | 272,015 tokens/s | time left 0:13:02
+step  32000/57860 | loss 1.641 | 272,054 tokens/s | time left 0:12:59
+
+Once upon a time there was a little girl named Jane. She was three years old and loved to explore. One day, Jane found a big, round object in the garden. It was very pretty and shining. She had never seen a object like this before. She quickly touched it and it felt rough to the touch. Jane was delighted! She kept touching the object and learning more about it. 
+
+Jane was so happy with her discovery that she decided to keep it forever. She kept it with her all the time and even took it to bed with her and held it close to her. Jane loved her object so much and kept it close to her heart.
+
+The end.
+
+step  32100/57860 | loss 1.555 | 271,853 tokens/s | time left 0:12:56
+step  32200/57860 | loss 1.648 | 271,893 tokens/s | time left 0:12:53
+step  32300/57860 | loss 1.461 | 271,931 tokens/s | time left 0:12:50
+step  32400/57860 | loss 1.562 | 271,970 tokens/s | time left 0:12:47
+step  32500/57860 | loss 1.430 | 272,008 tokens/s | time left 0:12:44
+step  32600/57860 | loss 1.477 | 272,047 tokens/s | time left 0:12:41
+step  32700/57860 | loss 1.391 | 272,086 tokens/s | time left 0:12:38
+step  32800/57860 | loss 1.500 | 272,124 tokens/s | time left 0:12:34
+step  32900/57860 | loss 1.398 | 272,162 tokens/s | time left 0:12:31
+step  33000/57860 | loss 1.398 | 272,200 tokens/s | time left 0:12:28
+step  33100/57860 | loss 1.359 | 272,237 tokens/s | time left 0:12:25
+step  33200/57860 | loss 1.625 | 272,274 tokens/s | time left 0:12:22
+step  33300/57860 | loss 1.641 | 272,310 tokens/s | time left 0:12:19
+step  33400/57860 | loss 1.320 | 272,346 tokens/s | time left 0:12:16
+step  33500/57860 | loss 1.406 | 272,383 tokens/s | time left 0:12:13
+step  33600/57860 | loss 1.312 | 272,419 tokens/s | time left 0:12:10
+step  33700/57860 | loss 1.469 | 272,455 tokens/s | time left 0:12:06
+step  33800/57860 | loss 1.602 | 272,490 tokens/s | time left 0:12:03
+step  33900/57860 | loss 1.461 | 272,525 tokens/s | time left 0:12:00
+step  34000/57860 | loss 1.492 | 272,559 tokens/s | time left 0:11:57
+
+Once upon a time, there was a little girl named Lily. One day, Lily's mommy asked her to help wash the dishes. Lily grabbed a big dish and started washing the dishes. 
+
+Suddenly, Lily's mommy said, "Lily, you need to be obedient and practice washing your hands. You can do it!" Lily nodded and continued washing the dishes. 
+
+After finished washing the dishes, Lily's mommy said, "Good job, Lily! You are such a little helper." Lily smiled and felt proud of herself. She learned that being obedient and taking care of things can make you happy. The end.
+
+step  34100/57860 | loss 1.547 | 272,379 tokens/s | time left 0:11:55
+step  34200/57860 | loss 1.430 | 272,414 tokens/s | time left 0:11:52
+step  34300/57860 | loss 1.508 | 272,448 tokens/s | time left 0:11:48
+step  34400/57860 | loss 1.422 | 272,483 tokens/s | time left 0:11:45
+step  34500/57860 | loss 1.562 | 272,517 tokens/s | time left 0:11:42
+step  34600/57860 | loss 1.656 | 272,551 tokens/s | time left 0:11:39
+step  34700/57860 | loss 1.695 | 272,585 tokens/s | time left 0:11:36
+step  34800/57860 | loss 1.352 | 272,619 tokens/s | time left 0:11:33
+step  34900/57860 | loss 1.508 | 272,652 tokens/s | time left 0:11:30
+step  35000/57860 | loss 1.539 | 272,685 tokens/s | time left 0:11:27
+step  35100/57860 | loss 1.484 | 272,711 tokens/s | time left 0:11:24
+step  35200/57860 | loss 1.453 | 272,737 tokens/s | time left 0:11:21
+step  35300/57860 | loss 1.492 | 272,768 tokens/s | time left 0:11:18
+step  35400/57860 | loss 1.586 | 272,798 tokens/s | time left 0:11:14
+step  35500/57860 | loss 1.383 | 272,828 tokens/s | time left 0:11:11
+step  35600/57860 | loss 1.445 | 272,857 tokens/s | time left 0:11:08
+step  35700/57860 | loss 1.602 | 272,885 tokens/s | time left 0:11:05
+step  35800/57860 | loss 1.344 | 272,913 tokens/s | time left 0:11:02
+step  35900/57860 | loss 1.664 | 272,942 tokens/s | time left 0:10:59
+step  36000/57860 | loss 1.336 | 272,971 tokens/s | time left 0:10:56
+
+Once upon a time, there was a chicken named philanthrop. She lived on a farm with her friends, the cows and the chickens. Every day she would walk around and explore the farm.
+
+One day, she came across a big, red barn. She was about to go inside when she heard someone mention something. She was scared, but she wanted to go inside, but she didn't want her friends to find out what was making them do.
+
+The next day, her friends went and she heard them mention the barn. She thought it was too dangerous, but she knew it was important to stay safe. She listened to her friends and stayed safe.
+
+The next day, her friends came back to the barn. They were happy to see her again and they all played together. She had learned that it is important to listen to her friends, even when it is scary.
+
+step  36100/57860 | loss 1.523 | 272,758 tokens/s | time left 0:10:54
+step  36200/57860 | loss 1.398 | 272,786 tokens/s | time left 0:10:50
+step  36300/57860 | loss 1.555 | 272,816 tokens/s | time left 0:10:47
+step  36400/57860 | loss 1.484 | 272,848 tokens/s | time left 0:10:44
+step  36500/57860 | loss 1.305 | 272,880 tokens/s | time left 0:10:41
+step  36600/57860 | loss 1.438 | 272,912 tokens/s | time left 0:10:38
+step  36700/57860 | loss 1.555 | 272,945 tokens/s | time left 0:10:35
+step  36800/57860 | loss 1.391 | 272,976 tokens/s | time left 0:10:32
+step  36900/57860 | loss 1.516 | 273,008 tokens/s | time left 0:10:29
+step  37000/57860 | loss 1.539 | 273,039 tokens/s | time left 0:10:26
+step  37100/57860 | loss 1.375 | 273,070 tokens/s | time left 0:10:23
+step  37200/57860 | loss 1.523 | 273,101 tokens/s | time left 0:10:20
+step  37300/57860 | loss 1.477 | 273,132 tokens/s | time left 0:10:17
+step  37400/57860 | loss 1.492 | 273,162 tokens/s | time left 0:10:14
+step  37500/57860 | loss 1.586 | 273,193 tokens/s | time left 0:10:11
+step  37600/57860 | loss 1.500 | 273,223 tokens/s | time left 0:10:07
+step  37700/57860 | loss 1.609 | 273,254 tokens/s | time left 0:10:04
+step  37800/57860 | loss 1.547 | 273,284 tokens/s | time left 0:10:01
+step  37900/57860 | loss 1.297 | 273,313 tokens/s | time left 0:09:58
+step  38000/57860 | loss 1.289 | 273,343 tokens/s | time left 0:09:55
+
+Once upon a time, there was a little girl named Lily. She had a big, nice dog named Max. One day, Lily and Max went for a walk in the park. They saw a little bird that had hurt its wing. Lily said, "Oh no, that bird is dead. We should help it."
+
+Max barked and wagged his tail. He knew that Lily was right. They took the bird home and gave it some medicine to make it feel better. The bird was very happy and chirped a song to thank them.
+
+Lily and Max learned that it's important to help others when they need it. They also learned that it's important to push out our mouths to help others. And they all lived happily ever after.
+
+step  38100/57860 | loss 1.500 | 273,150 tokens/s | time left 0:09:53
+step  38200/57860 | loss 1.523 | 273,180 tokens/s | time left 0:09:50
+step  38300/57860 | loss 1.281 | 273,210 tokens/s | time left 0:09:46
+step  38400/57860 | loss 1.406 | 273,240 tokens/s | time left 0:09:43
+step  38500/57860 | loss 1.586 | 273,269 tokens/s | time left 0:09:40
+step  38600/57860 | loss 1.484 | 273,299 tokens/s | time left 0:09:37
+step  38700/57860 | loss 1.438 | 273,328 tokens/s | time left 0:09:34
+step  38800/57860 | loss 1.445 | 273,357 tokens/s | time left 0:09:31
+step  38900/57860 | loss 1.312 | 273,386 tokens/s | time left 0:09:28
+step  39000/57860 | loss 1.633 | 273,415 tokens/s | time left 0:09:25
+step  39100/57860 | loss 1.508 | 273,444 tokens/s | time left 0:09:22
+step  39200/57860 | loss 1.570 | 273,473 tokens/s | time left 0:09:19
+step  39300/57860 | loss 1.523 | 273,502 tokens/s | time left 0:09:16
+step  39400/57860 | loss 1.469 | 273,531 tokens/s | time left 0:09:13
+step  39500/57860 | loss 1.453 | 273,560 tokens/s | time left 0:09:10
+step  39600/57860 | loss 1.469 | 273,589 tokens/s | time left 0:09:07
+step  39700/57860 | loss 1.445 | 273,618 tokens/s | time left 0:09:04
+step  39800/57860 | loss 1.477 | 273,647 tokens/s | time left 0:09:01
+step  39900/57860 | loss 1.602 | 273,676 tokens/s | time left 0:08:58
+step  40000/57860 | loss 1.469 | 273,705 tokens/s | time left 0:08:55
+
+Once upon a time there was a little girl called Mary. She was only three years old. One day, Mary had a big problem. She couldn't fit all the things in the house, so she looked around her room. She asked her mom for help.
+
+"Mom, can you tell me what I need?" Mary asked.
+
+"Yes, of course," her mom replied. She pointed to the kitchen cupboard.
+
+Mary was very excited and quickly ran upstairs to the cupboard. She opened the cupboard and there was a big box of cocoa inside.
+
+"Wow, you must have the cocoa!" said Mary's mom.
+
+Mary smiled and thanked her mom. She scooped some cocoa into a plate and started to eat it.
+
+"Yum, this is delicious!" she said.
+
+Mary smiled and said, "This is the most delicious cocoa I've ever had!" 
+
+The end.
+
+step  40100/57860 | loss 1.391 | 273,500 tokens/s | time left 0:08:52
+step  40200/57860 | loss 1.453 | 273,528 tokens/s | time left 0:08:49
+step  40300/57860 | loss 1.352 | 273,557 tokens/s | time left 0:08:46
+step  40400/57860 | loss 1.539 | 273,585 tokens/s | time left 0:08:43
+step  40500/57860 | loss 1.477 | 273,614 tokens/s | time left 0:08:40
+step  40600/57860 | loss 1.305 | 273,642 tokens/s | time left 0:08:37
+step  40700/57860 | loss 1.422 | 273,670 tokens/s | time left 0:08:34
+step  40800/57860 | loss 1.398 | 273,698 tokens/s | time left 0:08:31
+step  40900/57860 | loss 1.367 | 273,726 tokens/s | time left 0:08:28
+step  41000/57860 | loss 1.406 | 273,754 tokens/s | time left 0:08:25
+step  41100/57860 | loss 1.367 | 273,781 tokens/s | time left 0:08:21
+step  41200/57860 | loss 1.438 | 273,808 tokens/s | time left 0:08:18
+step  41300/57860 | loss 1.312 | 273,835 tokens/s | time left 0:08:15
+step  41400/57860 | loss 1.523 | 273,862 tokens/s | time left 0:08:12
+step  41500/57860 | loss 1.422 | 273,888 tokens/s | time left 0:08:09
+step  41600/57860 | loss 1.336 | 273,914 tokens/s | time left 0:08:06
+step  41700/57860 | loss 1.594 | 273,941 tokens/s | time left 0:08:03
+step  41800/57860 | loss 1.648 | 273,967 tokens/s | time left 0:08:00
+step  41900/57860 | loss 1.438 | 273,992 tokens/s | time left 0:07:57
+step  42000/57860 | loss 1.555 | 274,018 tokens/s | time left 0:07:54
+
+Once upon a time, there was a little girl called Lucy. She was three years old and was always exploring. One day, she wanted to go on an adventure, so she decided to go explore the woods.
+
+She was walking around, searching for new things. She noticed a big tree with some bright red apples on it. She walked closer and spotted a big, juicy apple. She was so excited, she grabbed the apple and started to chew.
+
+Suddenly, Lucy heard a noise in the bushes nearby. She peeked in and saw a furry creature! It was a squirrel! Lucy was scared, but the squirrel told her it was okay.
+
+Lucy was very happy to see the squirrel and they became friends. She waved goodbye to the squirrel and continued on her adventure.
+
+step  42100/57860 | loss 1.523 | 273,844 tokens/s | time left 0:07:51
+step  42200/57860 | loss 1.430 | 273,870 tokens/s | time left 0:07:48
+step  42300/57860 | loss 1.516 | 273,897 tokens/s | time left 0:07:45
+step  42400/57860 | loss 1.531 | 273,923 tokens/s | time left 0:07:42
+step  42500/57860 | loss 1.336 | 273,949 tokens/s | time left 0:07:39
+step  42600/57860 | loss 1.438 | 273,975 tokens/s | time left 0:07:36
+step  42700/57860 | loss 1.352 | 274,001 tokens/s | time left 0:07:33
+step  42800/57860 | loss 1.578 | 274,023 tokens/s | time left 0:07:30
+step  42900/57860 | loss 1.281 | 274,043 tokens/s | time left 0:07:27
+step  43000/57860 | loss 1.617 | 274,063 tokens/s | time left 0:07:24
+step  43100/57860 | loss 1.430 | 274,084 tokens/s | time left 0:07:21
+step  43200/57860 | loss 1.469 | 274,101 tokens/s | time left 0:07:18
+step  43300/57860 | loss 1.336 | 274,117 tokens/s | time left 0:07:15
+step  43400/57860 | loss 1.406 | 274,134 tokens/s | time left 0:07:12
+step  43500/57860 | loss 1.422 | 274,151 tokens/s | time left 0:07:09
+step  43600/57860 | loss 1.383 | 274,167 tokens/s | time left 0:07:06
+step  43700/57860 | loss 1.492 | 274,183 tokens/s | time left 0:07:03
+step  43800/57860 | loss 1.461 | 274,201 tokens/s | time left 0:07:00
+step  43900/57860 | loss 1.438 | 274,223 tokens/s | time left 0:06:57
+step  44000/57860 | loss 1.375 | 274,244 tokens/s | time left 0:06:54
+
+Once upon a time there was a little girl called Daisy. Daisy was only three years old and had an incredible gift. Every day she would take a walk in her garden and pass some beautiful flowers. 
+
+One day, Daisy was walking and noticed a beautiful flower that was sitting in the grass. She wanted to take it home, but she knew that it wasn't hers. 
+
+Daisy was very disappointed, but she was still very excited. She couldn't wait to pass the flower back from the garden. 
+
+But one day, when Daisy came back home she found that her garden was gone. She was very sad, but she knew that she would have a better ending.
+
+step  44100/57860 | loss 1.438 | 274,080 tokens/s | time left 0:06:51
+step  44200/57860 | loss 1.258 | 274,104 tokens/s | time left 0:06:48
+step  44300/57860 | loss 1.297 | 274,125 tokens/s | time left 0:06:45
+step  44400/57860 | loss 1.305 | 274,146 tokens/s | time left 0:06:42
+step  44500/57860 | loss 1.359 | 274,166 tokens/s | time left 0:06:39
+step  44600/57860 | loss 1.438 | 274,189 tokens/s | time left 0:06:36
+step  44700/57860 | loss 1.453 | 274,210 tokens/s | time left 0:06:33
+step  44800/57860 | loss 1.438 | 274,231 tokens/s | time left 0:06:30
+step  44900/57860 | loss 1.477 | 274,251 tokens/s | time left 0:06:27
+step  45000/57860 | loss 1.453 | 274,272 tokens/s | time left 0:06:24
+step  45100/57860 | loss 1.352 | 274,293 tokens/s | time left 0:06:21
+step  45200/57860 | loss 1.523 | 274,314 tokens/s | time left 0:06:18
+step  45300/57860 | loss 1.219 | 274,334 tokens/s | time left 0:06:15
+step  45400/57860 | loss 1.578 | 274,355 tokens/s | time left 0:06:12
+step  45500/57860 | loss 1.430 | 274,375 tokens/s | time left 0:06:09
+step  45600/57860 | loss 1.305 | 274,395 tokens/s | time left 0:06:06
+step  45700/57860 | loss 1.438 | 274,414 tokens/s | time left 0:06:03
+step  45800/57860 | loss 1.586 | 274,434 tokens/s | time left 0:06:00
+step  45900/57860 | loss 1.570 | 274,451 tokens/s | time left 0:05:57
+step  46000/57860 | loss 1.422 | 274,468 tokens/s | time left 0:05:54
+
+Once upon a time, there was a little bird who loved to fly. Every day, he would go out for a long fly and explore the world. One morning, while flying, the little bird saw a great big cloud in the sky. It had a long road below it and it looked like a big hug. The little bird was excited and wanted to meet the cloud, so he flew down and landed on top of the cloud. 
+
+The cloud was so friendly and felt the little bird warm and safe. It seemed like the cloud was giving him a warm hug. The cloud felt like it was love that the little bird was never alone or sad, it just wanted to be a special friend.
+
+The little bird and the cloud became friends, and they spent many happy days together, every morning. They would fly and explore the world, and the little bird always felt loved and cared for. 
+
+The end.
+
+step  46100/57860 | loss 1.250 | 274,278 tokens/s | time left 0:05:51
+step  46200/57860 | loss 1.398 | 274,296 tokens/s | time left 0:05:48
+step  46300/57860 | loss 1.438 | 274,314 tokens/s | time left 0:05:45
+step  46400/57860 | loss 1.516 | 274,334 tokens/s | time left 0:05:42
+step  46500/57860 | loss 1.336 | 274,354 tokens/s | time left 0:05:39
+step  46600/57860 | loss 1.484 | 274,375 tokens/s | time left 0:05:36
+step  46700/57860 | loss 1.445 | 274,396 tokens/s | time left 0:05:33
+step  46800/57860 | loss 1.477 | 274,417 tokens/s | time left 0:05:30
+step  46900/57860 | loss 1.352 | 274,438 tokens/s | time left 0:05:27
+step  47000/57860 | loss 1.250 | 274,458 tokens/s | time left 0:05:24
+step  47100/57860 | loss 1.484 | 274,479 tokens/s | time left 0:05:21
+step  47200/57860 | loss 1.430 | 274,499 tokens/s | time left 0:05:18
+step  47300/57860 | loss 1.430 | 274,520 tokens/s | time left 0:05:15
+step  47400/57860 | loss 1.211 | 274,540 tokens/s | time left 0:05:12
+step  47500/57860 | loss 1.547 | 274,560 tokens/s | time left 0:05:09
+step  47600/57860 | loss 1.445 | 274,580 tokens/s | time left 0:05:06
+step  47700/57860 | loss 1.570 | 274,600 tokens/s | time left 0:05:03
+step  47800/57860 | loss 1.539 | 274,620 tokens/s | time left 0:05:00
+step  47900/57860 | loss 1.383 | 274,641 tokens/s | time left 0:04:57
+step  48000/57860 | loss 1.547 | 274,660 tokens/s | time left 0:04:54
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she found a shiny rock that was very pretty. 
+
+Lily wanted to show her new rock to her friend, Max, but she didn't know how to make it fit. She decided to attach a piece of string to the rock to make it fit better. 
+
+Lily's mom saw the rock and said, "Wow, Lily! That's a very nice rock. Let's hang it up and admire it every day." 
+
+Lily was so happy that she had found a way to share her rock with her friend. They both admired the rock and played with it all day long. From that day on, Lily knew that sharing was the best way to feel good about others.
+
+step  48100/57860 | loss 1.531 | 274,501 tokens/s | time left 0:04:51
+step  48200/57860 | loss 1.406 | 274,521 tokens/s | time left 0:04:48
+step  48300/57860 | loss 1.445 | 274,542 tokens/s | time left 0:04:45
+step  48400/57860 | loss 1.453 | 274,562 tokens/s | time left 0:04:42
+step  48500/57860 | loss 1.398 | 274,583 tokens/s | time left 0:04:39
+step  48600/57860 | loss 1.438 | 274,602 tokens/s | time left 0:04:36
+step  48700/57860 | loss 1.461 | 274,622 tokens/s | time left 0:04:33
+step  48800/57860 | loss 1.398 | 274,641 tokens/s | time left 0:04:30
+step  48900/57860 | loss 1.492 | 274,661 tokens/s | time left 0:04:27
+step  49000/57860 | loss 1.617 | 274,679 tokens/s | time left 0:04:24
+step  49100/57860 | loss 1.383 | 274,694 tokens/s | time left 0:04:21
+step  49200/57860 | loss 1.375 | 274,704 tokens/s | time left 0:04:18
+step  49300/57860 | loss 1.570 | 274,717 tokens/s | time left 0:04:15
+step  49400/57860 | loss 1.477 | 274,730 tokens/s | time left 0:04:12
+step  49500/57860 | loss 1.438 | 274,743 tokens/s | time left 0:04:09
+step  49600/57860 | loss 1.422 | 274,759 tokens/s | time left 0:04:06
+step  49700/57860 | loss 1.477 | 274,769 tokens/s | time left 0:04:03
+step  49800/57860 | loss 1.375 | 274,766 tokens/s | time left 0:04:00
+step  49900/57860 | loss 1.562 | 274,778 tokens/s | time left 0:03:57
+step  50000/57860 | loss 1.453 | 274,792 tokens/s | time left 0:03:54
+
+Once upon a time there was a terrible problem. The problem was very big and it made a long, messy mess.
+
+One day, a little girl named Anna came over and saw the mess. She said, â€œOh no! What a mess!â€
+
+But then the little girl had a wonderful idea. She said, â€œI know what we can do! Let's clean up the mess together.â€
+
+So the two of them worked together to clean up the mess. They tidied up the mess, and the little girl was able to finish the big mess.
+
+The little girl was so happy and said, â€œThank you for helping me! Now the big mess is all gone!â€
+
+step  50100/57860 | loss 1.438 | 274,643 tokens/s | time left 0:03:51
+step  50200/57860 | loss 1.266 | 274,661 tokens/s | time left 0:03:48
+step  50300/57860 | loss 1.344 | 274,680 tokens/s | time left 0:03:45
+step  50400/57860 | loss 1.500 | 274,699 tokens/s | time left 0:03:42
+step  50500/57860 | loss 1.219 | 274,718 tokens/s | time left 0:03:39
+step  50600/57860 | loss 1.594 | 274,733 tokens/s | time left 0:03:36
+step  50700/57860 | loss 1.453 | 274,747 tokens/s | time left 0:03:33
+step  50800/57860 | loss 1.602 | 274,756 tokens/s | time left 0:03:30
+step  50900/57860 | loss 1.344 | 274,771 tokens/s | time left 0:03:28
+step  51000/57860 | loss 1.344 | 274,787 tokens/s | time left 0:03:25
+step  51100/57860 | loss 1.500 | 274,798 tokens/s | time left 0:03:22
+step  51200/57860 | loss 1.234 | 274,805 tokens/s | time left 0:03:19
+step  51300/57860 | loss 1.531 | 274,824 tokens/s | time left 0:03:16
+step  51400/57860 | loss 1.344 | 274,842 tokens/s | time left 0:03:13
+step  51500/57860 | loss 1.414 | 274,860 tokens/s | time left 0:03:10
+step  51600/57860 | loss 1.281 | 274,879 tokens/s | time left 0:03:07
+step  51700/57860 | loss 1.391 | 274,897 tokens/s | time left 0:03:04
+step  51800/57860 | loss 1.555 | 274,915 tokens/s | time left 0:03:01
+step  51900/57860 | loss 1.391 | 274,933 tokens/s | time left 0:02:58
+step  52000/57860 | loss 1.406 | 274,950 tokens/s | time left 0:02:55
+
+Once upon a time, there was a little boy named Timmy. Timmy loved to play outside and explore. One day, Timmy found a long stick on the ground. He picked it up and started to play with it. 
+
+Suddenly, Timmy saw a butterfly and he stopped moving. He tried to catch it, but he was too slow. He just couldn't catch it. Timmy started to suffer because he was scared of flying and running. 
+
+Timmy's mom saw him and asked what was wrong. Timmy told her that he couldn't catch the butterfly he found. His mom smiled and said, "Don't worry, Timmy. We can catch it together. Let's catch it!" 
+
+So, Timmy and his mom caught the butterfly and Timmy felt very happy. He learned that sometimes things just need a little help to catch them.
+
+step  52100/57860 | loss 1.469 | 274,754 tokens/s | time left 0:02:52
+step  52200/57860 | loss 1.375 | 274,772 tokens/s | time left 0:02:49
+step  52300/57860 | loss 1.430 | 274,789 tokens/s | time left 0:02:46
+step  52400/57860 | loss 1.211 | 274,806 tokens/s | time left 0:02:43
+step  52500/57860 | loss 1.438 | 274,822 tokens/s | time left 0:02:40
+step  52600/57860 | loss 1.383 | 274,838 tokens/s | time left 0:02:37
+step  52700/57860 | loss 1.445 | 274,855 tokens/s | time left 0:02:34
+step  52800/57860 | loss 1.352 | 274,873 tokens/s | time left 0:02:31
+step  52900/57860 | loss 1.375 | 274,891 tokens/s | time left 0:02:28
+step  53000/57860 | loss 1.391 | 274,910 tokens/s | time left 0:02:25
+step  53100/57860 | loss 1.477 | 274,929 tokens/s | time left 0:02:22
+step  53200/57860 | loss 1.422 | 274,948 tokens/s | time left 0:02:19
+step  53300/57860 | loss 1.352 | 274,968 tokens/s | time left 0:02:16
+step  53400/57860 | loss 1.328 | 274,988 tokens/s | time left 0:02:13
+step  53500/57860 | loss 1.391 | 275,007 tokens/s | time left 0:02:10
+step  53600/57860 | loss 1.516 | 275,027 tokens/s | time left 0:02:07
+step  53700/57860 | loss 1.312 | 275,046 tokens/s | time left 0:02:04
+step  53800/57860 | loss 1.500 | 275,065 tokens/s | time left 0:02:01
+step  53900/57860 | loss 1.141 | 275,085 tokens/s | time left 0:01:58
+step  54000/57860 | loss 1.414 | 275,104 tokens/s | time left 0:01:55
+
+Once upon a time, there was a little girl named Lily. She loved to play outside, but one day she accidentally stepped on a big rock and hurt her foot. Her mom came to help and bandked her foot to make it feel better. 
+
+Lily's mom reminded her that it's important to be safe and not hit things if she does not listen. Lily learned her lesson and promised to be more careful in the future. 
+
+From that day on, Lily always remembered to be careful and not play near rocks. She also made sure to wave her arms when she walked by, so that no one would get hurt again.
+
+step  54100/57860 | loss 1.367 | 274,981 tokens/s | time left 0:01:52
+step  54200/57860 | loss 1.414 | 275,000 tokens/s | time left 0:01:49
+step  54300/57860 | loss 1.367 | 275,020 tokens/s | time left 0:01:46
+step  54400/57860 | loss 1.141 | 275,040 tokens/s | time left 0:01:43
+step  54500/57860 | loss 1.391 | 275,059 tokens/s | time left 0:01:40
+step  54600/57860 | loss 1.398 | 275,079 tokens/s | time left 0:01:37
+step  54700/57860 | loss 1.344 | 275,098 tokens/s | time left 0:01:34
+step  54800/57860 | loss 1.492 | 275,118 tokens/s | time left 0:01:31
+step  54900/57860 | loss 1.328 | 275,137 tokens/s | time left 0:01:28
+step  55000/57860 | loss 1.484 | 275,156 tokens/s | time left 0:01:25
+step  55100/57860 | loss 1.422 | 275,175 tokens/s | time left 0:01:22
+step  55200/57860 | loss 1.328 | 275,193 tokens/s | time left 0:01:19
+step  55300/57860 | loss 1.500 | 275,212 tokens/s | time left 0:01:16
+step  55400/57860 | loss 1.297 | 275,230 tokens/s | time left 0:01:13
+step  55500/57860 | loss 1.461 | 275,248 tokens/s | time left 0:01:10
+step  55600/57860 | loss 1.383 | 275,266 tokens/s | time left 0:01:07
+step  55700/57860 | loss 1.422 | 275,283 tokens/s | time left 0:01:04
+step  55800/57860 | loss 1.562 | 275,301 tokens/s | time left 0:01:01
+step  55900/57860 | loss 1.430 | 275,319 tokens/s | time left 0:00:58
+step  56000/57860 | loss 1.555 | 275,338 tokens/s | time left 0:00:55
+
+Once upon a time, there was a wild frog. He liked to hop around and explore. One day, he hopped into a garden full of pretty flowers and sounds. He hopped carefully around the garden, looking at all the beautiful things. He saw a big tree with a lot of branches. He heard a funny sound coming from the tree. So, he hopped up to the top of the tree and looked around. Suddenly, he saw a big blue bird hopping around. The bird saw the frog and it flew down and landed on the ground next to him. The frog was so surprised. He had never seen a blue bird before! The two were soon great friends, and they talked and played together. They hopped around the garden until it was time to say goodbye. The frog hopped back down the tree and waved goodbye. He was so happy he had made a new friend.
+
+step  56100/57860 | loss 1.297 | 275,192 tokens/s | time left 0:00:52
+step  56200/57860 | loss 1.586 | 275,211 tokens/s | time left 0:00:49
+step  56300/57860 | loss 1.461 | 275,230 tokens/s | time left 0:00:46
+step  56400/57860 | loss 1.453 | 275,250 tokens/s | time left 0:00:43
+step  56500/57860 | loss 1.438 | 275,269 tokens/s | time left 0:00:40
+step  56600/57860 | loss 1.336 | 275,288 tokens/s | time left 0:00:37
+step  56700/57860 | loss 1.398 | 275,307 tokens/s | time left 0:00:35
+step  56800/57860 | loss 1.422 | 275,325 tokens/s | time left 0:00:32
+step  56900/57860 | loss 1.344 | 275,344 tokens/s | time left 0:00:29
+step  57000/57860 | loss 1.391 | 275,363 tokens/s | time left 0:00:26
+step  57100/57860 | loss 1.359 | 275,382 tokens/s | time left 0:00:23
+step  57200/57860 | loss 1.430 | 275,401 tokens/s | time left 0:00:20
+step  57300/57860 | loss 1.320 | 275,419 tokens/s | time left 0:00:17
+step  57400/57860 | loss 1.430 | 275,438 tokens/s | time left 0:00:14
+step  57500/57860 | loss 1.312 | 275,456 tokens/s | time left 0:00:11
+step  57600/57860 | loss 1.484 | 275,475 tokens/s | time left 0:00:08
+step  57700/57860 | loss 1.344 | 275,493 tokens/s | time left 0:00:05
+step  57800/57860 | loss 1.258 | 275,511 tokens/s | time left 0:00:02
+Model saved to out/model.pt after 0:28:41
