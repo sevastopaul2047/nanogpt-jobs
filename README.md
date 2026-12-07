@@ -88,6 +88,20 @@ The trained model successfully generates short, coherent stories, although occas
 - GPU scheduling and dependency installation affect total experiment duration.
 - Model weights are saved periodically, but the original implementation does not support full training resumption.
 
+### Model and training artifacts
+
+- [Download trained model weights on Hugging Face](https://huggingface.co/sevastopaul2041/nanogpt-tinystories-51m)
+- [Training logs](artifacts/training.log)
+- [Job execution metadata](artifacts/job.json)
+- [Hugging Face training job](https://huggingface.co/jobs/sevastopaul2041/6b15b17c5f905d9800622ea9)
+
+The published checkpoint can be downloaded and used for inference without retraining:
+
+```bash
+hf download sevastopaul2041/nanogpt-tinystories-51m model.pt --local-dir out
+uv run --with-requirements requirements.txt sample.py "Once upon a time"
+```
+
 ### Attribution
 
 This work reproduces the original training implementation by [scienceetonnante](https://github.com/scienceetonnante/nanogpt-jobs). The original model architecture and training algorithm remain unchanged.
